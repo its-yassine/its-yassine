@@ -20,22 +20,22 @@ A web app to organize and track Ausbildung applications.
 - Python, Streamlit, SQLite
 - CRUD operations and database basics
 
-### [German Invoice Generator](https://github.com/its-yassine/german_invoice_generator)
+### [German Invoice Generator](https://github.com/its-yassine/german-invoice-generator)
 Creates German invoices and calculates VAT (MwSt.).
 - Python, Streamlit
 - Calculation logic and user input handling
 
-### [GitHub Repository Explorer](https://github.com/its-yassine/github_repository_explorer)
+### [GitHub Repository Explorer](https://github.com/its-yassine/github-repository-explorer)
 Explore public GitHub profiles and repositories through a dashboard.
 - Python, Streamlit, GitHub REST API
 - API requests, JSON data, filtering, and visualization
 
-### [Smart File Organizer](https://github.com/its-yassine/smart_file_organizer)
+### [Smart File Organizer](https://github.com/its-yassine/smart-file-organizer)
 A command-line tool that sorts files into folders by file type, with a preview mode.
 - Python standard library
 - File handling, `pathlib`, `shutil`, and command-line arguments
 
-### [Secure Password Generator](https://github.com/its-yassine/secure_password_generator)
+### [Secure Password Generator](https://github.com/its-yassine/secure-password-generator)
 A terminal program that generates customizable random passwords.
 - Python standard library
 - `secrets`, user input, and command-line programming
