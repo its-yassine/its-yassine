@@ -15,7 +15,7 @@ I enjoy learning by building small applications, improving my code, and understa
 
 ## 🚀 Projects
 
-### [Ausbildung Tracker](https://github.com/its-yassine/ausbildung_tracker)
+### [Ausbildung Tracker](https://github.com/its-yassine/ausbildung-tracker)
 A web app to organize and track Ausbildung applications.
 - Python, Streamlit, SQLite
 - CRUD operations and database basics
