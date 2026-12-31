@@ -1,7 +1,7 @@
 <!-- Header Banner -->
 <p align="center">
   <a href="https://f1-stats-api.vercel.app" target="_blank">
-    <img src="./assets/banner.png" width="100%" alt="Yassine El Mourabit — Software & Backend Developer" style="border-radius: 12px;" />
+    <img src="/assets/banner.png" width="100%" alt="Yassine El Mourabit — Software & Backend Developer" style="border-radius: 12px;" />
   </a>
 </p>
 
