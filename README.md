@@ -115,12 +115,8 @@ I'm **Yassine El Mourabit**, a Python and backend developer based in Casablanca,
 ---
 
 ### 📊 GitHub Stats
-
 <p align="center">
-  <a href="https://github.com/its-yassine">
-    <img src="https://github-readme-stats.vercel.app/api?username=its-yassine&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0E0E10&title_color=FF5A36&icon_color=FF5A36&text_color=94A3B8" height="165" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=its-yassine&layout=compact&theme=tokyonight&hide_border=true&bg_color=0E0E10&title_color=FF5A36&text_color=94A3B8" height="165" />
-  </a>
+  <img src="https://streak-stats.demolab.com?user=its-yassine&theme=dark&hide_border=true&background=0E0E10&ring=FF5A36&fire=FF5A36&currStreakLabel=FF5A36" height="165" />
 </p>
 
 ---
