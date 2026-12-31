@@ -14,7 +14,7 @@
 
 <!-- Social Links -->
 <p align="center">
-  <a href="https://linkedin.com/in/elmourabityassine" target="_blank">
+  <a href="https://www.linkedin.com/in/yassine-elmourabit/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/its-yassine" target="_blank">
