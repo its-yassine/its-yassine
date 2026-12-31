@@ -106,10 +106,10 @@ I'm **Yassine El Mourabit**, an aspiring software developer based in Casablanca,
 
 | Provider | Course | Credential |
 | :--- | :--- | :---: |
-| ![Michigan](https://img.shields.io/badge/Univ._of_Michigan-00274C?style=flat-square&logo=coursera&logoColor=white) | **Python for Everybody Specialization** | [Verify ↗](YOUR_COURSERA_LINK) |
-| ![Google](https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white) | **Introduction to Git and GitHub** | [Verify ↗](YOUR_COURSERA_LINK) |
-| ![UC Davis](https://img.shields.io/badge/UC_Davis-022851?style=flat-square&logo=coursera&logoColor=white) | **SQL for Data Science** | [Verify ↗](YOUR_COURSERA_LINK) |
-| ![IBM](https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white) | **Hands-on Introduction to Linux Commands and Shell Scripting** | [Verify ↗](YOUR_COURSERA_LINK) |
+| ![Michigan](https://img.shields.io/badge/Univ._of_Michigan-00274C?style=flat-square&logo=coursera&logoColor=white) | **Python for Everybody Specialization** | [Verify ↗](https://coursera.org/share/6164c8165fa451d668ff55f07ae13f9d) |
+| ![Google](https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white) | **Introduction to Git and GitHub** | [Verify ↗](https://coursera.org/share/49795d32d41660ba3263715a314ecb3c) |
+| ![UC Davis](https://img.shields.io/badge/UC_Davis-022851?style=flat-square&logo=coursera&logoColor=white) | **SQL for Data Science** | [Verify ↗](https://coursera.org/share/8ef6ca08dd8feb3dd29fab96c2f1870a) |
+| ![IBM](https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white) | **Hands-on Introduction to Linux Commands and Shell Scripting** | [Verify ↗](https://coursera.org/share/c32ced7b0a2de3fd5ffe1a6c6774820e) |
 
 ---
 
