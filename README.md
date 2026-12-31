@@ -102,16 +102,14 @@ I'm **Yassine El Mourabit**, an aspiring software developer based in Casablanca,
   </tr>
 </table>
 
-<details>
-  <summary><strong>📚 Courses Completed</strong></summary>
-  <br>
-  <ul>
-    <li>Python for Everybody Specialization</li>
-    <li>Introduction to Git and GitHub</li>
-    <li>SQL for Data Science</li>
-    <li>Hands-on Introduction to Linux Commands and Shell Scripting</li>
-  </ul>
-</details>
+### 📚 Courses & Certifications
+
+| Provider | Course | Credential |
+| :--- | :--- | :---: |
+| ![Michigan](https://img.shields.io/badge/Univ._of_Michigan-00274C?style=flat-square&logo=coursera&logoColor=white) | **Python for Everybody Specialization** | [Verify ↗](YOUR_COURSERA_LINK) |
+| ![Google](https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white) | **Introduction to Git and GitHub** | [Verify ↗](YOUR_COURSERA_LINK) |
+| ![UC Davis](https://img.shields.io/badge/UC_Davis-022851?style=flat-square&logo=coursera&logoColor=white) | **SQL for Data Science** | [Verify ↗](YOUR_COURSERA_LINK) |
+| ![IBM](https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white) | **Hands-on Introduction to Linux Commands and Shell Scripting** | [Verify ↗](YOUR_COURSERA_LINK) |
 
 ---
 
