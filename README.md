@@ -1,14 +1,14 @@
 <!-- Header Banner -->
 <p align="center">
   <a href="https://f1-stats-api.vercel.app" target="_blank">
-    <img src="assets/banner.svg" width="100%" alt="Yassine El Mourabit — Software & Backend Developer" style="border-radius: 12px;" />
+    <img src="assets/banner.svg" width="100%" alt="Yassine El Mourabit — Software Development Fundamentals" style="border-radius: 12px;" />
   </a>
 </p>
 
 <!-- Quick Status & Badges -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Backend_Development_%7C_Python-FF5A36?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Goal-Ausbildung_Germany_2025--2026-16161A?style=for-the-badge&logo=germany&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-IT_Fundamentals_%7C_Problem_Solving-FF5A36?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Goal-Ausbildung_Germany_2027-16161A?style=for-the-badge&logo=germany&logoColor=white" />
   <img src="https://img.shields.io/badge/Location-Casablanca,_Morocco-16161A?style=for-the-badge" />
 </p>
 
@@ -29,39 +29,38 @@
 
 ### ✦ About Me
 
-I'm **Yassine El Mourabit**, a Python and backend developer based in Casablanca, Morocco. I specialize in building practical, reliable backend REST APIs, automated pipelines, and database solutions. 
+I'm **Yassine El Mourabit**, an aspiring software developer based in Casablanca, Morocco. I'm building a solid foundation in **databases (SQL), version control (Git), Linux, and web/API concepts**—currently using Python as a learning tool to turn ideas into small, working projects.
 
-* 🇩🇪 **Targeting:** Ausbildung as a **Fachinformatiker für Anwendungsentwicklung** in Germany (2025 – 2026).
-* 🗣 **Languages:** Arabic, English, German (A2, studying B1).
-* ⚙️ **Philosophy:** *"Solving real problems: from concrete need to working code."*
+- 🇩🇪 **Goal:** Applying for an **Ausbildung as a Fachinformatiker für Anwendungsentwicklung** in Germany.
+- 🗣 **Languages:** Arabic, English, French, and German (A2, currently studying B1).
+- 💡 **Mindset:** Curious, adaptable, and eager to learn whatever stack and workflows a team uses.
 
 ---
 
-### 🛠 Core Tech Stack
+### 🛠 Tools & Fundamentals
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 ---
 
-### 🏎️ Featured Projects
+### 🏎️ Learning Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>01 / F1 Stats API</h4>
-      <p>Formula 1 statistics REST API providing real-time standings, race results, and historical data.</p>
+      <p>A Formula 1 stats REST API built to practice database design, API routing, and working with real-world data.</p>
       <p>
-        <code>Python</code> • <code>FastAPI</code> • <code>SQLite</code> • <code>Pytest</code>
+        <code>REST API</code> • <code>SQLite</code> • <code>FastAPI</code> • <code>Python</code>
       </p>
       <p>
         <a href="https://f1-stats-api.vercel.app" target="_blank"><strong>Try Live Demo ↗</strong></a> &nbsp;|&nbsp;
@@ -70,9 +69,9 @@ I'm **Yassine El Mourabit**, a Python and backend developer based in Casablanca,
     </td>
     <td width="50%" valign="top">
       <h4>02 / German Invoice Generator</h4>
-      <p>Automated business invoice billing platform generating compliant PDF receipts.</p>
+      <p>A simple web utility that generates clean PDF invoices to practice form handling, layouts, and scripting.</p>
       <p>
-        <code>Python</code> • <code>Streamlit</code> • <code>HTML/CSS</code> • <code>PDFGen</code>
+        <code>HTML/CSS</code> • <code>Streamlit</code> • <code>Python</code>
       </p>
       <p>
         <a href="https://github.com/its-yassine" target="_blank"><strong>View Repository ↗</strong></a>
@@ -82,9 +81,9 @@ I'm **Yassine El Mourabit**, a Python and backend developer based in Casablanca,
   <tr>
     <td width="50%" valign="top">
       <h4>03 / Ausbildung Tracker</h4>
-      <p>Application pipeline and tracking dashboard for training programs in Germany.</p>
+      <p>A personal database-backed tracker to organize and follow up on my Ausbildung applications.</p>
       <p>
-        <code>Python</code> • <code>SQLite</code> • <code>Bash</code>
+        <code>SQLite</code> • <code>Bash</code> • <code>Python</code>
       </p>
       <p>
         <a href="https://github.com/its-yassine" target="_blank"><strong>View Repository ↗</strong></a>
@@ -92,9 +91,9 @@ I'm **Yassine El Mourabit**, a Python and backend developer based in Casablanca,
     </td>
     <td width="50%" valign="top">
       <h4>04 / GitHub Repository Explorer</h4>
-      <p>CLI and web interface utility for exploring and analyzing repository metrics.</p>
+      <p>A small utility for fetching and exploring repository information via public REST APIs.</p>
       <p>
-        <code>Python</code> • <code>REST API</code> • <code>Pandas</code>
+        <code>REST API</code> • <code>JSON</code> • <code>Pandas</code>
       </p>
       <p>
         <a href="https://github.com/its-yassine" target="_blank"><strong>View Repository ↗</strong></a>
@@ -104,17 +103,19 @@ I'm **Yassine El Mourabit**, a Python and backend developer based in Casablanca,
 </table>
 
 <details>
-  <summary><strong>⚙️ Technical Architecture Highlights</strong></summary>
+  <summary><strong>📚 Courses Completed</strong></summary>
   <br>
   <ul>
-    <li><strong>F1 Stats API:</strong> Structured endpoints with schema validation (Pydantic), layered database caching, and automated CI test suites.</li>
-    <li><strong>Data Pipeline:</strong> Automated data extraction and transformation with Python scripting, logging, and environment management.</li>
+    <li>Python for Everybody Specialization</li>
+    <li>Introduction to Git and GitHub</li>
+    <li>SQL for Data Science</li>
+    <li>Hands-on Introduction to Linux Commands and Shell Scripting</li>
   </ul>
 </details>
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=its-yassine&theme=dark&hide_border=true&background=0E0E10&ring=FF5A36&fire=FF5A36&currStreakLabel=FF5A36" height="165" />
 </p>
@@ -122,6 +123,6 @@ I'm **Yassine El Mourabit**, a Python and backend developer based in Casablanca,
 ---
 
 <p align="center">
-  <em>"Let's turn your ideas into impact."</em><br>
+  <em>Always learning, building, and open to feedback.</em><br>
   <strong><a href="mailto:elmourabityassine1@gmail.com">Get in Touch →</a></strong>
 </p>
