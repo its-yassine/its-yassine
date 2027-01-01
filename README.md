@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <a href="https://f1-stats-api.vercel.app" target="_blank">
+  <a href="https://portfolio-version2-seven.vercel.app" target="_blank">
     <img src="assets/banner.svg" width="100%" alt="Yassine El Mourabit — Software Development Fundamentals" style="border-radius: 12px;" />
   </a>
 </p>
@@ -23,13 +23,16 @@
   <a href="mailto:elmourabityassine1@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <a href="https://portfolio-version2-seven.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-FF5A36?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
 </p>
 
 ---
 
 ### ✦ About Me
 
-I'm **Yassine El Mourabit**, an aspiring software developer based in Casablanca, Morocco. I'm building a solid foundation in **databases (SQL), version control (Git), Linux, and web/API concepts**—currently using Python as a learning tool to turn ideas into small, working projects.
+I'm **Yassine El Mourabit**, an aspiring software developer based in Casablanca, Morocco. I'm building a solid foundation in **databases (SQL), version control (Git), Linux, and web/API concepts**—using Python and Next.js to turn ideas into small, working projects.
 
 - 🇩🇪 **Goal:** Applying for an **Ausbildung as a Fachinformatiker für Anwendungsentwicklung** in Germany.
 - 🗣 **Languages:** Arabic, English, French, and German (A2, currently studying B1).
@@ -48,6 +51,10 @@ I'm **Yassine El Mourabit**, an aspiring software developer based in Casablanca,
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 </p>
 
 ---
@@ -63,40 +70,43 @@ I'm **Yassine El Mourabit**, an aspiring software developer based in Casablanca,
         <code>REST API</code> • <code>SQLite</code> • <code>FastAPI</code> • <code>Python</code>
       </p>
       <p>
-        <a href="https://f1-stats-api.vercel.app" target="_blank"><strong>Try Live Demo ↗</strong></a> &nbsp;|&nbsp;
-        <a href="https://github.com/its-yassine" target="_blank"><strong>View Code ↗</strong></a>
+        <a href="https://f1-stats-api.vercel.app/docs" target="_blank"><strong>Try Live Demo ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://github.com/its-yassine/F1-stats-API" target="_blank"><strong>View Code ↗</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>02 / German Invoice Generator</h4>
-      <p>A simple web utility that generates clean PDF invoices to practice form handling, layouts, and scripting.</p>
+      <p>A bilingual German invoice (Rechnung) generator with automatic MwSt. calculation and a print-ready preview.</p>
       <p>
-        <code>HTML/CSS</code> • <code>Streamlit</code> • <code>Python</code>
+        <code>Next.js</code> • <code>TypeScript</code> • <code>Tailwind CSS</code>
       </p>
       <p>
-        <a href="https://github.com/its-yassine" target="_blank"><strong>View Repository ↗</strong></a>
+        <a href="https://german-invoice-generator.vercel.app" target="_blank"><strong>Try Live Demo ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://github.com/its-yassine/German-invoice-Generator" target="_blank"><strong>View Code ↗</strong></a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>03 / Ausbildung Tracker</h4>
-      <p>A personal database-backed tracker to organize and follow up on my Ausbildung applications.</p>
+      <p>A bilingual tracker to organize and follow up on my Ausbildung applications. Entries stay in the browser session and are not stored on a server.</p>
       <p>
-        <code>SQLite</code> • <code>Bash</code> • <code>Python</code>
+        <code>Next.js</code> • <code>TypeScript</code> • <code>Tailwind CSS</code>
       </p>
       <p>
-        <a href="https://github.com/its-yassine" target="_blank"><strong>View Repository ↗</strong></a>
+        <a href="https://ausbildung-tracker.vercel.app" target="_blank"><strong>Try Live Demo ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://github.com/its-yassine/Ausbildung-Tracker" target="_blank"><strong>View Code ↗</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>04 / GitHub Repository Explorer</h4>
-      <p>A small utility for fetching and exploring repository information via public REST APIs.</p>
+      <p>A bilingual explorer for GitHub profiles and repositories: filter and sort repos and see the language mix.</p>
       <p>
-        <code>REST API</code> • <code>JSON</code> • <code>Pandas</code>
+        <code>Next.js</code> • <code>GitHub REST API</code> • <code>TypeScript</code>
       </p>
       <p>
-        <a href="https://github.com/its-yassine" target="_blank"><strong>View Repository ↗</strong></a>
+        <a href="https://github-repository-explorer-chi.vercel.app/?user=its-yassine" target="_blank"><strong>Try Live Demo ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://github.com/its-yassine/Github-Repository-Explorer" target="_blank"><strong>View Code ↗</strong></a>
       </p>
     </td>
   </tr>
